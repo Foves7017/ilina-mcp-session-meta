@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-mcp-session-meta",
-  "version": "0.1.0",
+  "version": "1.0.1",
   "description": "Attach the calling conversation's identity to outbound MCP requests via JSON-RPC params._meta",
   "type": "module",
   "main": "index.js",

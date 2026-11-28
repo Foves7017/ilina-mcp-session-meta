@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Ilina MCP Session Metadata",
+    "description": "Attaches the calling conversation's identity to outbound MCP JSON-RPC requests through params._meta, so an MCP server can tell which DSH session is calling."
+  }
+}

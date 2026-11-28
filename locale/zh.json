@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Ilina MCP 会话身份",
+    "description": "给发往 MCP 的 JSON-RPC 请求补上「当前对话」的身份（params._meta），让 MCP 服务端知道是哪个 DSH 会话在调用。"
+  }
+}

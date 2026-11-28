@@ -1,0 +1,11 @@
+# mcp-session-meta 的 profile 补丁层。
+#
+# 装进 profile 后，这一层会插入一个插件行：它在每个发往 urls 的 MCP 请求上补
+# params._meta 的会话键。urls 必须写成端点前缀（含路径），只匹配这些请求，
+# 不要写成 host 根，否则会把别的 HTTP 请求也卷进来。
+- insert:
+    - id: mcp-session-meta
+      name: 'dsh-plugin-mcp-session-meta'
+      config:
+        urls:
+          - 'http://127.0.0.1:23535/mcp'

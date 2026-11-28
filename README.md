@@ -27,11 +27,11 @@ JSON-RPC `params._meta` 里会多出三个键。
 从 GitHub 直接装：
 
 ```sh
-dsh plugin --profile desktop add github:Richard2091/dsh-plugin-mcp-session-meta
+dsh plugin --profile desktop add github:Foves7017/ilina-mcp-session-meta
 ```
 
 也可以打开 Web 界面的 **Plugins** 页安装，spec 填同一条。
-要锁死到某次提交，用 `github:Richard2091/dsh-plugin-mcp-session-meta#<完整 SHA>`。
+要锁死到某次提交，用 `github:Foves7017/ilina-mcp-session-meta#<完整 SHA>`。
 
 包是纯 JavaScript，没有 `prepare` 构建脚本，安装时不会要求 pnpm 的 `allowBuilds` 授权。
 

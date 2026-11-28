@@ -43,10 +43,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Richard2091/dsh-plugin-mcp-session-meta.git"
+    "url": "git+https://github.com/Foves7017/ilina-mcp-session-meta.git"
   },
-  "homepage": "https://github.com/Richard2091/dsh-plugin-mcp-session-meta#readme",
+  "homepage": "https://github.com/Foves7017/ilina-mcp-session-meta#readme",
   "bugs": {
-    "url": "https://github.com/Richard2091/dsh-plugin-mcp-session-meta/issues"
+    "url": "https://github.com/Foves7017/ilina-mcp-session-meta/issues"
   }
 }
